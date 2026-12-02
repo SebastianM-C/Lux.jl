@@ -17,7 +17,7 @@ LineSearches = "7"
 Lux = "1"
 Optimization = "4, 5"
 OptimizationOptimJL = "0.4"
-OrdinaryDiffEqLowOrderRK = "1"
+OrdinaryDiffEqLowOrderRK = "1, 2"
 SciMLSensitivity = "7.57"
 
 [sources]
